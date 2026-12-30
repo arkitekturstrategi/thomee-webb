@@ -211,6 +211,11 @@ nav a.aktiv {
 
 .tjanst h3 {
     margin-top: 0;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
 }
 /* IKONER I TJÄNSTERUTOR */
 
@@ -505,4 +510,13 @@ footer a:visited {
 footer a:hover {
     color: #ffffff;
     text-decoration: underline;
+}
+.underrubrik {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #123D59;
+    letter-spacing: 0.5px;
+    margin-top: 8px;
+    margin-bottom: 25px;
+    text-align: center;
 }
