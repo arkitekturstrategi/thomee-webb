@@ -128,7 +128,7 @@ nav a.aktiv {
 }
 
 .accentlinje {
-    width: 70px;
+    width: 150px;
     height: 3px;
     background-color: var(--orange);
     margin: 0 auto 30px;
