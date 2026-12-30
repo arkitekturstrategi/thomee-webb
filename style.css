@@ -1,0 +1,508 @@
+/* FÄRGER */
+:root {
+    --morkbla: #123D59;
+    --orange: #E58A24;
+    --sandbeige: #EDE5D8;
+    --varmvit: #FAF9F6;
+    --text: #303840;
+}
+
+/* GRUNDINSTÄLLNINGAR */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+font-family: "Avenir", "Avenir Next", "Segoe UI", Arial, sans-serif;
+    background-color: var(--varmvit);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+h1, h2, h3 {
+    color: var(--morkbla);
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+h3 {
+    font-size: 21px;
+}
+
+/* SIDHUVUD */
+/* SIDHUVUD */
+
+header {
+    background-color: var(--varmvit);
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+/* LOGOTYP */
+
+.logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 125px;
+    height: auto;
+    display: block;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 40px;
+    margin-left: auto;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--morkbla);
+    font-size: 16px;
+    font-weight: 500;
+    white-space: nowrap;
+    padding: 10px 0;
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a.aktiv {
+    color: var(--morkbla);
+    border-bottom-color: var(--orange);
+}
+/* STARTBILD */
+.hero {
+    width: 100%;
+    height: 440px;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 55%;
+    display: block;
+}
+/* FÖRETAGSNAMN OCH HUVUDBUDSKAP */
+
+.foretagsnamn {
+    font-size: 48px;
+    font-weight: 600;
+    color: var(--morkbla);
+    margin-bottom: 20px;
+    letter-spacing: 0.3px;
+}
+
+.accentlinje {
+    width: 70px;
+    height: 3px;
+    background-color: var(--orange);
+    margin: 0 auto 30px;
+}
+
+.huvudbudskap {
+    font-size: 27px;
+    font-weight: 400;
+    color: var(--morkbla);
+    margin-bottom: 25px;
+}
+
+@media (max-width: 768px) {
+    .foretagsnamn {
+        font-size: 29px;
+    }
+
+    .huvudbudskap {
+        font-size: 22px;
+    }
+}
+/* INTRODUKTION */
+.intro {
+    text-align: center;
+    padding: 35px 20px 25px;
+}
+
+.intro .container {
+    max-width: 850px;
+}
+
+.ingress {
+    font-size: 21px;
+    color: var(--morkbla);
+    margin-bottom: 25px;
+}
+
+/* KNAPPAR */
+.knapp {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+
+    background-color: var(--morkbla);
+    color: white;
+
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 4px;
+
+    transition: background-color 0.2s;
+}
+
+.knapp:hover {
+    background-color: #245B7D;
+}
+
+/* TJÄNSTER */
+.tjanster {
+    background-color: var(--sandbeige);
+    padding: 80px 0 90px;
+}
+
+.tjanster h2 {
+    text-align: center;
+}
+
+.tjanster-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tjanst {
+    background-color: white;
+    padding: 30px;
+    border-top: 4px solid var(--orange);
+    border-radius: 4px;
+}
+
+.tjanst h3 {
+    margin-top: 0;
+}
+/* IKONER I TJÄNSTERUTOR */
+
+.tjanst-ikon {
+    display: block;
+    width: 90px;
+    height: 80px;
+    object-fit: contain;
+    margin: 0 auto 25px;
+}
+
+.tjanst h3 {
+    text-align: center;
+}
+/* PERSONLIG PRESENTATION */
+
+.om-hanna {
+    padding: 40px 25px 70px;
+    background-color: var(--varmvit);
+    border: none;
+}
+
+.om-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 45px;
+    align-items: center;
+
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 45px 55px;
+
+    background-color: var(--sandbeige);
+    border: 2px solid var(--morkbla);
+    border-radius: 8px;
+}
+
+.om-bild img {
+    width: 85%;
+    height: 400px;
+    object-fit: contain;
+    object-position: center bottom;
+    display: block;
+    margin: 0 auto;
+}
+
+.om-text h2 {
+    margin-top: 0;
+}
+
+/* SIDFOT */
+footer {
+    background-color: var(--morkbla);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* MOBILANPASSNING */
+@media (max-width: 768px) {
+
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo img {
+        width: 135px;
+    }
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+    width: 100%;
+    margin-left: 0;
+}
+
+
+    nav a {
+        font-size: 15px;
+    }
+
+    .hero {
+        height: 280px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+.intro {
+    padding: 30px 15px 25px;
+}
+
+    .ingress {
+        font-size: 18px;
+    }
+
+    .tjanster {
+        padding: 55px 0;
+    }
+
+    .tjanster-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .om-hanna {
+        padding: 55px 0;
+    }
+
+.om-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 30px 25px;
+}
+
+.om-bild img {
+    width: 55%;
+    height: auto;
+    max-height: 260px;
+    object-fit: contain;
+    object-position: center bottom;
+    display: block;
+    margin: 0 auto;
+}
+}
+/* KONTAKTSIDA */
+
+.kontakt-sektion {
+    padding: 30px 0 80px;
+}
+
+.kontakt-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.kontakt-info,
+.kontakt-formular {
+    background-color: var(--sandbeige);
+    padding: 40px;
+    border: 1px solid var(--morkbla);
+    border-radius: 8px;
+}
+
+.kontakt-info h2,
+.kontakt-formular h2 {
+    margin-top: 0;
+}
+
+.kontakt-info a {
+    color: var(--morkbla);
+    text-decoration: underline;
+}
+
+.kontakt-info a:hover {
+    color: #A95700;
+}
+
+/* FORMULÄR */
+
+.kontakt-formular form {
+    display: flex;
+    flex-direction: column;
+}
+
+.kontakt-formular label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--morkbla);
+}
+
+.kontakt-formular input,
+.kontakt-formular textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #a9a9a9;
+    border-radius: 4px;
+    background-color: white;
+    font: inherit;
+}
+
+.kontakt-formular input:focus,
+.kontakt-formular textarea:focus {
+    outline: 2px solid var(--morkbla);
+    outline-offset: 2px;
+}
+
+.kontakt-formular .knapp {
+    align-self: flex-start;
+    border: none;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+}
+
+/* MOBILANPASSNING */
+
+@media (max-width: 768px) {
+
+    .kontakt-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .kontakt-info,
+    .kontakt-formular {
+        padding: 25px;
+    }
+
+    .kontakt-sektion {
+        padding: 20px 0 55px;
+    }
+}
+/* INTEGRITETSINFORMATION */
+
+.integritet-info {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 25px;
+    color: var(--text);
+}
+
+.integritet-info a {
+    color: var(--morkbla);
+    text-decoration: underline;
+}
+
+.integritet-info a:hover {
+    color: #A95700;
+}
+/* INTEGRITETSPOLICY */
+
+.integritet-sida {
+    padding: 60px 25px 90px;
+}
+
+.integritet-sida .container {
+    max-width: 850px;
+}
+
+.integritet-sida h1 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.integritet-sida h2 {
+    font-size: 23px;
+    margin-top: 35px;
+    margin-bottom: 12px;
+}
+
+.integritet-sida p {
+    margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+
+    .integritet-sida {
+        padding: 40px 15px 60px;
+    }
+
+    .integritet-sida h1 {
+        font-size: 30px;
+    }
+
+}
+/* LÄNK I SIDFOT */
+
+footer a,
+footer a:visited {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
